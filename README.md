@@ -1,20 +1,87 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+---
 
-# Run and deploy your AI Studio app
+🌿 रोपवैद्य (Ropvaidya) - AI Plant Disease Finder
 
-This contains everything you need to run your app locally.
+रोपवैद्य is a specialized AI-powered web application designed to help farmers and gardeners identify plant diseases instantly. By simply uploading a photo of a plant leaf, users receive an expert-level diagnosis and detailed treatment steps—all in Marathi.
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+---
 
-## Run Locally
+🚀 Live Demo
 
-**Prerequisites:**  Node.js
+Check it out here:https://ropvaidya.vercel.app/
+
+---
+
+✨ Features
+
+- Instant Diagnosis: Uses Google's Gemini 3 Flash model for high-speed, accurate image analysis.
+- Localized Context: All medical advice and diagnosis are provided in Marathi for better local accessibility.
+- Mobile-First Design: Responsive UI built with Tailwind CSS, optimized for field use on smartphones.
+- Seamless Camera Integration: Quickly snap a photo or pick from the gallery (no app install required).
+- Offline Alerts: Built-in checks to notify users if their internet connection is unstable.
+---
+
+🛠️ Technical Stack
+
+- Frontend: React (TypeScript)
+- Bundler: Vite
+- AI Engine: Google Generative AI (Gemini API)
+- Styling: Tailwind CSS
+- Hosting: Vercel
+---
+
+📦 Local Setup
+
+To run this project locally on your machine:
+
+1. Clone the repository:
+   
+   Bash
+2. Install dependencies:
+   
+   Bash
+3. Set up Environment Variables:
+   
+   	Create a .env file in the root directory and add your Gemini API Key:
+   
+   Code snippet
+4. Run Development Server:
+   
+   Bash
+---
+
+📁 Project Structure
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Plaintext
+
+```
+├── src/
+│   ├── components/       # UI Components (Toast, Header, etc.)
+│   ├── services/         # Gemini API logic
+│   ├── types/            # TypeScript interfaces
+│   └── App.tsx           # Main application logic
+├── index.html            # Main entry point with Noto Sans Devanagari font
+└── tailwind.config.js    # Styling configurations
+
+```
+
+---
+
+🛡️ Privacy & Security
+
+- API Security: The project uses Vercel's Environment Variables to ensure the API key is never exposed in the source code.
+- Data Handling: Images are processed via the Gemini API and are not stored permanently by the application.
+---
+
+🤝 Contribution
+
+Contributions are welcome! If you have suggestions for new features or better Marathi translations for agricultural terms, feel free to open an issue or pull request.
+
+---
+
+📜 Quote
+
+"निसर्ग हाच श्रेष्ठ गुरू आहे, त्याचे रक्षण करणे आपले कर्तव्य आहे."
+---
+	

@@ -1,0 +1,8 @@
+
+{
+  "name": "रोपवैद्य (RopVaidya) - वनस्पती रोग शोधक",
+  "description": "A plant disease identification app that analyzes leaf photos and provides detailed health reports and treatments in Marathi using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
